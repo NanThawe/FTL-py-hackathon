@@ -1,0 +1,194 @@
+[
+  {
+    "mean_co2": 439.0083540852866,
+    "load": 3.4234315630000003,
+    "outdoor_temp": 11.7275,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.3693726252000002,
+    "CPI_Index_calculated": 64.10982292329366
+  },
+  {
+    "mean_co2": 438.94755472819014,
+    "load": 3.531570676,
+    "outdoor_temp": 11.14,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.4126282704,
+    "CPI_Index_calculated": 62.97612655955306
+  },
+  {
+    "mean_co2": 439.98222100151924,
+    "load": 4.27879199,
+    "outdoor_temp": 10.79166667,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.7115167960000002,
+    "CPI_Index_calculated": 55.142493907218594
+  },
+  {
+    "mean_co2": 442.1137768215604,
+    "load": 3.41821453,
+    "outdoor_temp": 10.62166667,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.3672858120000002,
+    "CPI_Index_calculated": 64.16451665230191
+  },
+  {
+    "mean_co2": 443.1459545898439,
+    "load": 3.531308153,
+    "outdoor_temp": 10.17666667,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.4125232612,
+    "CPI_Index_calculated": 62.97887876790988
+  },
+  {
+    "mean_co2": 446.8419541083442,
+    "load": 3.319529764,
+    "outdoor_temp": 10.12333333,
+    "solar_rad": 41.0,
+    "carbon_usage_kg": 1.3278119056,
+    "CPI_Index_calculated": 65.19909662311039
+  },
+  {
+    "mean_co2": 461.3176877509224,
+    "load": 3.0124909939999998,
+    "outdoor_temp": 11.33083333,
+    "solar_rad": 188.75,
+    "carbon_usage_kg": 1.2049963976,
+    "CPI_Index_calculated": 68.41799427650979
+  },
+  {
+    "mean_co2": 507.526044752333,
+    "load": 4.760696747000001,
+    "outdoor_temp": 13.08583333,
+    "solar_rad": 362.6666667,
+    "carbon_usage_kg": 1.9042786988000004,
+    "CPI_Index_calculated": 50.090356382471136
+  },
+  {
+    "mean_co2": 525.364979010688,
+    "load": 7.359403674999999,
+    "outdoor_temp": 15.6725,
+    "solar_rad": 537.5,
+    "carbon_usage_kg": 2.94376147,
+    "CPI_Index_calculated": 22.846332338172324
+  },
+  {
+    "mean_co2": 521.3297764756945,
+    "load": 8.836855716999999,
+    "outdoor_temp": 18.81916667,
+    "solar_rad": 693.0,
+    "carbon_usage_kg": 3.5347422868,
+    "CPI_Index_calculated": 7.357190979887374
+  },
+  {
+    "mean_co2": 526.4238210720488,
+    "load": 10.098115620000002,
+    "outdoor_temp": 21.9025,
+    "solar_rad": 831.0833333,
+    "carbon_usage_kg": 4.039246248,
+    "CPI_Index_calculated": 0.0
+  },
+  {
+    "mean_co2": 529.7735112169055,
+    "load": 11.056836992000001,
+    "outdoor_temp": 24.58333333,
+    "solar_rad": 961.75,
+    "carbon_usage_kg": 4.4227347968,
+    "CPI_Index_calculated": 0.0
+  },
+  {
+    "mean_co2": 522.9809760538739,
+    "load": 12.090080180999998,
+    "outdoor_temp": 26.7775,
+    "solar_rad": 1033.333333,
+    "carbon_usage_kg": 4.836032072399999,
+    "CPI_Index_calculated": 0.0
+  },
+  {
+    "mean_co2": 529.491555718316,
+    "load": 12.070165971000002,
+    "outdoor_temp": 28.16333333,
+    "solar_rad": 989.8333333,
+    "carbon_usage_kg": 4.828066388400001,
+    "CPI_Index_calculated": 0.0
+  },
+  {
+    "mean_co2": 556.8074673461914,
+    "load": 10.931481954,
+    "outdoor_temp": 27.91333333,
+    "solar_rad": 856.0,
+    "carbon_usage_kg": 4.372592781600001,
+    "CPI_Index_calculated": 0.0
+  },
+  {
+    "mean_co2": 602.5815103827583,
+    "load": 9.307733447,
+    "outdoor_temp": 28.8175,
+    "solar_rad": 721.8333333,
+    "carbon_usage_kg": 3.7230933788000002,
+    "CPI_Index_calculated": 2.420657329316034
+  },
+  {
+    "mean_co2": 650.160712958442,
+    "load": 7.640939508000001,
+    "outdoor_temp": 28.725,
+    "solar_rad": 569.5833333,
+    "carbon_usage_kg": 3.0563758032000004,
+    "CPI_Index_calculated": 19.894799435042376
+  },
+  {
+    "mean_co2": 685.2568886311851,
+    "load": 6.702394615999999,
+    "outdoor_temp": 28.235,
+    "solar_rad": 386.25,
+    "carbon_usage_kg": 2.6809578464,
+    "CPI_Index_calculated": 29.734208153585584
+  },
+  {
+    "mean_co2": 688.720001695421,
+    "load": 4.348524355,
+    "outdoor_temp": 27.09666667,
+    "solar_rad": 177.0,
+    "carbon_usage_kg": 1.7394097420000003,
+    "CPI_Index_calculated": 54.41144177961761
+  },
+  {
+    "mean_co2": 688.1262213134765,
+    "load": 2.944312907,
+    "outdoor_temp": 24.8275,
+    "solar_rad": 51.41666667,
+    "carbon_usage_kg": 1.1777251628,
+    "CPI_Index_calculated": 69.13275184363252
+  },
+  {
+    "mean_co2": 662.5887984551326,
+    "load": 3.537735258,
+    "outdoor_temp": 22.23083333,
+    "solar_rad": 1.416666667,
+    "carbon_usage_kg": 1.4150941032000002,
+    "CPI_Index_calculated": 62.91149902559703
+  },
+  {
+    "mean_co2": 525.1199996609159,
+    "load": 3.453246046,
+    "outdoor_temp": 19.98083333,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.3812984184000001,
+    "CPI_Index_calculated": 63.797257284218134
+  },
+  {
+    "mean_co2": 479.1100427924262,
+    "load": 4.163402735,
+    "outdoor_temp": 18.705,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.665361094,
+    "CPI_Index_calculated": 56.35219847367126
+  },
+  {
+    "mean_co2": 468.03591006808807,
+    "load": 3.569273257,
+    "outdoor_temp": 17.9225,
+    "solar_rad": 1.0,
+    "carbon_usage_kg": 1.4277093028,
+    "CPI_Index_calculated": 62.58086458821308
+  }
+]
